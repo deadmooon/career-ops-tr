@@ -1,0 +1,16 @@
+{
+  "name": "career-ops-tr",
+  "version": "1.0.0",
+  "description": "Türkiye iş piyasası için yapay zeka destekli iş arama sistemi",
+  "type": "module",
+  "scripts": {
+    "tara": "node scan.mjs",
+    "doktor": "node doctor.mjs",
+    "pdf": "node generate-pdf.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "js-yaml": "^4.1.1",
+    "playwright": "1.61.0"
+  }
+}

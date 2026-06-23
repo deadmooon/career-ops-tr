@@ -1,0 +1,8 @@
+node_modules/
+cv.md
+config/profile.yml
+data/
+raporlar/
+output/
+.env
+.env.local

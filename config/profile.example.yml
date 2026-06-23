@@ -1,0 +1,45 @@
+# Profil Yapılandırması — kopyala: config/profile.yml
+
+kişisel:
+  ad_soyad: "Adın Soyadın"
+  email: "email@ornek.com"
+  telefon: "+90 5XX XXX XX XX"
+  konum: "İstanbul, Türkiye"
+  linkedin: "https://linkedin.com/in/kullanici-adi"
+  github: "https://github.com/kullanici-adi"
+  portfoy: ""
+
+hedef:
+  roller:
+    - "Backend Developer"
+    - "Software Engineer"
+    - "AI Developer"
+  seviye: "junior"          # junior / mid / senior
+  deneyim_yili: 0           # toplam yıl
+  konumlar:
+    - "İstanbul"
+    - "Uzaktan"
+  maas_beklentisi:
+    min_tl: 30000
+    hedef_tl: 45000
+
+tercihler:
+  sirket_tipleri:
+    - "startup"
+    - "teknoloji şirketi"
+    - "banka teknoloji"
+  kirmizi_cizgiler:
+    - "tam zamanlı ofis zorunlu"
+    - "taşımacılık sektörü"
+  uzaktan: true
+
+anlatı:
+  ozet: >
+    Yazılım geliştirmeye tutkulu, öğrenmeye açık bir mühendislik mezunuyum.
+    Yapay zeka ve backend sistemleri alanında kendimi geliştiriyorum.
+  guclu_yanlar:
+    - "Python ve FastAPI ile backend geliştirme"
+    - "LLM entegrasyonu ve AI uygulamaları"
+    - "Takım çalışması ve hızlı öğrenme"
+  en_iyi_basari: >
+    Mezuniyet projesinde gerçek zamanlı görüntü işleme sistemi geliştirdim.

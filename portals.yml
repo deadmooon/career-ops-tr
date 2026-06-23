@@ -1,0 +1,115 @@
+# career-ops-tr — Türk İş Portalları Yapılandırması
+# Buraya kendi şirket listeni ekle
+
+title_filter:
+  positive:
+    - "yazılım geliştirici"
+    - "software engineer"
+    - "backend developer"
+    - "frontend developer"
+    - "full stack"
+    - "yapay zeka"
+    - "ai developer"
+    - "machine learning"
+    - "veri bilimcisi"
+    - "data scientist"
+    - "siber güvenlik"
+    - "cyber security"
+    - "devops"
+    - "stajyer"
+    - "junior"
+    - "yeni mezun"
+    - "entry level"
+  negative:
+    - "10+ yıl"
+    - "10 years"
+    - "direktör"
+    - "director"
+    - "vp "
+
+location_filter:
+  - "istanbul"
+  - "ankara"
+  - "izmir"
+  - "uzaktan"
+  - "remote"
+  - "türkiye"
+
+# Web araması ile taranan portallar (LLM agent çalıştırır)
+web_search_queries:
+  - query: 'site:kariyer.net "yazılım geliştirici" OR "software engineer" OR "backend" istanbul OR ankara OR uzaktan'
+    portal: kariyer.net
+    enabled: true
+
+  - query: 'site:kariyer.net "yapay zeka" OR "AI developer" OR "makine öğrenmesi" istanbul OR ankara OR uzaktan'
+    portal: kariyer.net
+    enabled: true
+
+  - query: 'site:kariyer.net "siber güvenlik" OR "cyber security" OR "network security" istanbul OR ankara'
+    portal: kariyer.net
+    enabled: true
+
+  - query: 'site:kariyer.net "stajyer yazılım" OR "yeni mezun" OR "junior developer" 2025'
+    portal: kariyer.net
+    enabled: true
+
+  - query: 'site:techcareer.net "software engineer" OR "backend" OR "frontend" OR "AI" 2025'
+    portal: techcareer.net
+    enabled: true
+
+  - query: 'site:youthall.com "yazılım" OR "software" OR "data" stajyer OR junior'
+    portal: youthall.com
+    enabled: true
+
+  - query: 'site:linkedin.com/jobs "software engineer" OR "yazılım" Turkey OR Türkiye 2025'
+    portal: linkedin
+    enabled: true
+
+# Doğrudan takip edilen şirket sayfaları
+tracked_companies:
+  - name: Trendyol
+    careers_url: https://trendyol.com/kariyerimiz
+    scan_method: websearch
+    scan_query: '"trendyol" kariyer "yazılım" OR "mühendis" OR "developer" 2025'
+    enabled: true
+
+  - name: Getir
+    careers_url: https://getir.com/kariyer
+    scan_method: websearch
+    scan_query: '"getir" kariyer "yazılım" OR "developer" OR "engineer" 2025'
+    enabled: true
+
+  - name: Hepsiburada
+    careers_url: https://hepsiburada.com/kariyer
+    scan_method: websearch
+    scan_query: '"hepsiburada" kariyer "yazılım" OR "backend" OR "frontend" 2025'
+    enabled: true
+
+  - name: Sahibinden
+    careers_url: https://sahibinden.com/kariyer
+    scan_method: websearch
+    scan_query: '"sahibinden.com" kariyer "yazılım" OR "developer" 2025'
+    enabled: false
+
+  - name: Turkcell
+    careers_url: https://turkcell.com.tr/kariyer
+    scan_method: websearch
+    scan_query: '"turkcell" kariyer "yazılım" OR "software engineer" OR "AI" 2025'
+    enabled: false
+
+  - name: Vodafone Türkiye
+    careers_url: https://vodafone.com.tr/kariyer
+    scan_method: websearch
+    scan_query: '"vodafone türkiye" kariyer "yazılım" OR "teknoloji" 2025'
+    enabled: false
+
+  - name: Garanti BBVA Teknoloji
+    careers_url: https://garantiteknoloji.com.tr/kariyer
+    scan_method: websearch
+    scan_query: '"garanti teknoloji" kariyer "yazılım" OR "backend" 2025'
+    enabled: false
+
+  - name: Akbank
+    scan_method: websearch
+    scan_query: '"akbank" kariyer "yazılım mühendisi" OR "software engineer" 2025'
+    enabled: false
